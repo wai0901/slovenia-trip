@@ -148,6 +148,9 @@ section{padding:40px 0}
 .btn{font-size:13px;font-weight:600;padding:10px 15px;border-radius:11px;text-decoration:none;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
 .btn:hover{filter:brightness(.97)}
+.usd{font-weight:500;opacity:.7;font-size:.86em;margin-left:.12em;white-space:nowrap}
+.cost-card .val .usd{font-size:13px;opacity:.65}
+.cost-total .big .usd{font-size:15px;opacity:.78;color:#cfe0d9}
 .mmap{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#eef1ee}
 .mmap iframe{width:100%;height:230px;border:0;display:block}
 
@@ -571,6 +574,18 @@ const DAYS = [
 const $ = s => document.querySelector(s);
 function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/'/g,'&#39;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
 function enc(o){ return esc(JSON.stringify(o)); }
+/* append a small USD figure after every € amount (rate ~1.16) */
+const EUR_USD = 1.16;
+function usdNum(n){ let v=n*EUR_USD; v = v>=10 ? Math.round(v) : Math.round(v*10)/10; return v.toLocaleString('en-US'); }
+function addUSD(str, doEscape){
+  if(str==null) return '';
+  const base = (doEscape===false) ? String(str) : esc(str);
+  return base.replace(/€\s?(\d[\d,]*(?:\.\d+)?)(?:\s?[–-]\s?(\d[\d,]*(?:\.\d+)?))?/g, (mm,a,b)=>{
+    const pa=parseFloat(a.replace(/,/g,'')); if(isNaN(pa)) return mm;
+    const conv = b ? '≈$'+usdNum(pa)+'–'+usdNum(parseFloat(b.replace(/,/g,''))) : '≈$'+usdNum(pa);
+    return mm+' <span class="usd">'+conv+'</span>';
+  });
+}
 
 function card(it){
   const badge = it.closed ? `<span class="pill closed">${p(UI.badge.closed)}</span>` : (it.extra ? `<span class="pill">${p(UI.badge.extra)}</span>` : '');
@@ -579,7 +594,7 @@ function card(it){
   return `<button class="card" data-it='${enc(it)}'>
     <div class="thumb" ${img} data-name="${esc(nm)}"></div>
     <div class="cbody"><div class="cname">${esc(nm)}</div><div class="ctype">${esc(dz(it,'type'))}</div>
-    ${it.cost?`<span class="ccost">${esc(dz(it,'cost'))}</span>`:''}</div>${badge}</button>`;
+    ${it.cost?`<span class="ccost">${addUSD(dz(it,'cost'))}</span>`:''}</div>${badge}</button>`;
 }
 function hotelCard(h){
   const img = h.img ? `style="background-image:url('${h.img}')"` : '';
@@ -588,7 +603,7 @@ function hotelCard(h){
     <div class="hthumb" ${img}></div>
     <div class="hbody"><span class="tag">${label}${h.main?p(UI.badge.rec):''}</span>
     <div class="hname">${esc(dz(h,'name'))}</div><div class="hmeta">${esc(dz(h,'meta'))}</div>
-    <div class="hprice">${esc(dz(h,'price'))}</div>
+    <div class="hprice">${addUSD(dz(h,'price'))}</div>
     <div class="hpark"><span>🅿️</span><span>${esc(dz(h,'park'))}</span></div></div></button>`;
 }
 
@@ -604,19 +619,20 @@ function renderHeads(){
   const h=UI.heads;
   $("#heads").innerHTML =
     `<h3>${p(h.title)}</h3><p class="lead">${p(h.lead)}</p>
-     <div class="flaglist">${h.flags.map(f=>`<div class="flag ${f.cls}"><b>${p({en:f.en.b,zh:f.zh.b})}</b>${p({en:f.en.body,zh:f.zh.body})}</div>`).join('')}</div>`;
+     <div class="flaglist">${h.flags.map(f=>`<div class="flag ${f.cls}"><b>${p({en:f.en.b,zh:f.zh.b})}</b>${addUSD(p({en:f.en.body,zh:f.zh.body}))}</div>`).join('')}</div>`;
 }
 function renderCost(){
   const c=UI.cost;
   const cards = c.cards.map(cc=>{
     const val = (LANG==='zh' && cc.valZh) ? cc.valZh : cc.val;
-    return `<div class="cost-card"><div class="lab">${p(cc)?'':''}${p({en:cc.en.lab,zh:cc.zh.lab})}</div><div class="val">${val}</div><div class="sub">${p({en:cc.en.sub,zh:cc.zh.sub})}</div></div>`;
+    return `<div class="cost-card"><div class="lab">${p({en:cc.en.lab,zh:cc.zh.lab})}</div><div class="val">${addUSD(val,false)}</div><div class="sub">${addUSD(p({en:cc.en.sub,zh:cc.zh.sub}))}</div></div>`;
   }).join('');
+  const rate = LANG==='zh' ? '美元匯率約 €1 = $1.16' : 'USD shown at ~€1 = $1.16';
   $("#costWrap").innerHTML =
-    `<div class="sec-head"><h2>${p(c.h2)}</h2><p>${p(c.sub)}</p></div>
+    `<div class="sec-head"><h2>${p(c.h2)}</h2><p>${p(c.sub)} · ${rate}</p></div>
      <div class="cost-grid">${cards}</div>
-     <div class="cost-total"><div><div style="font-size:13px;color:#cfe0d9;margin-bottom:3px">${p({en:c.total.en.label,zh:c.total.zh.label})}</div><div class="big">${c.total.en.big}</div></div>
-     <div class="note">${p({en:c.total.en.note,zh:c.total.zh.note})}</div></div>`;
+     <div class="cost-total"><div><div style="font-size:13px;color:#cfe0d9;margin-bottom:3px">${p({en:c.total.en.label,zh:c.total.zh.label})}</div><div class="big">${addUSD(c.total.en.big,false)}</div></div>
+     <div class="note">${addUSD(p({en:c.total.en.note,zh:c.total.zh.note}))}</div></div>`;
 }
 function renderDays(){
   const days=$("#days"), nav=$("#daynav");
@@ -631,7 +647,7 @@ function renderDays(){
         <div class="drive">🚐 ${esc(dz(day,'drive'))}</div>
       </div>
       <div class="day-body"><p class="route">${dz(day,'route')}</p>
-      ${day.routeflag?`<div class="routeflag ${day.routeflag.cls}">${LANG==='zh'?day.routeflag.html_zh:day.routeflag.html}</div>`:''}`;
+      ${day.routeflag?`<div class="routeflag ${day.routeflag.cls}">${addUSD(LANG==='zh'?day.routeflag.html_zh:day.routeflag.html,false)}</div>`:''}`;
     if(mains.length){ html+=`<div class="subhead">${p(UI.subhead.main)}</div><div class="items">${mains.map(card).join('')}</div>`; }
     if(extras.length){ html+=`<div class="subhead">${p(UI.subhead.more)}</div><div class="items compact">${extras.map(card).join('')}</div>`; }
     if(day.hotels && day.hotels.length){ html+=`<div class="subhead">${p(UI.subhead.sleep)}</div>${day.hotels.map(hotelCard).join('')}`; }
@@ -672,10 +688,10 @@ function openModal(it){
   $("#mType").textContent = dz(it,'type')||'';
   $("#mName").textContent = dz(it,'name');
   const cost = it.isHotel ? dz(it,'price') : dz(it,'cost');
-  $("#mCost").textContent = cost||''; $("#mCost").style.display = cost?'inline-block':'none';
-  $("#mDesc").textContent = dz(it,'desc')||'';
+  $("#mCost").innerHTML = cost?addUSD(cost):''; $("#mCost").style.display = cost?'inline-block':'none';
+  $("#mDesc").innerHTML = addUSD(dz(it,'desc')||'');
   const pk=$("#mPark");
-  if(it.isHotel && (it.park||it.park_zh)){ pk.style.display='block'; pk.innerHTML='🅿️ <b>'+esc(p(UI.modal.park))+'：</b> '+esc(dz(it,'park')); }
+  if(it.isHotel && (it.park||it.park_zh)){ pk.style.display='block'; pk.innerHTML='🅿️ <b>'+esc(p(UI.modal.park))+'：</b> '+addUSD(dz(it,'park')); }
   else { pk.style.display='none'; }
   $("#mActions").innerHTML =
     `<a class="btn primary" href="${it.link}" target="_blank" rel="noopener">${p(it.isHotel?UI.modal.book:UI.modal.info)}</a>
