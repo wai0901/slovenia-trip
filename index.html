@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Slovenia Road Trip · Mar 28 – Apr 3, 2027</title>
+<meta name="description" content="A 7-person Slovenia road trip — Ljubljana, Bled, Bohinj, Soča Valley, Postojna & Piran.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Noto+Serif+TC:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbfaf7; --card:#ffffff; --ink:#1c2024; --ink2:#5b6168; --line:#e8e6df;
+  --accent:#2f7d5b; --accent-soft:#e7f1ea; --blue:#1d6fb8; --blue-soft:#e7f0f9;
+  --amber:#9a6212; --amber-soft:#f8eed8; --coral:#b14a2a; --coral-soft:#f7e7df;
+  --shadow:0 1px 2px rgba(20,30,40,.04),0 8px 24px rgba(20,30,40,.06);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+:lang(zh-Hant){line-height:1.75}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Fraunces,"Noto Serif TC",Georgia,serif;font-weight:600;letter-spacing:-.01em;margin:0}
+
+/* LANG TOGGLE */
+.langtoggle{position:fixed;top:14px;right:16px;z-index:80;display:flex;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);border-radius:999px;padding:3px;backdrop-filter:blur(8px);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.langtoggle.scrolled{background:var(--card);border-color:var(--line);box-shadow:var(--shadow)}
+.langtoggle button{border:none;background:transparent;color:#fff;font-family:inherit;font-size:13px;font-weight:600;padding:6px 13px;border-radius:999px;cursor:pointer;line-height:1.2;transition:all .15s}
+.langtoggle.scrolled button{color:var(--ink2)}
+.langtoggle button.active{background:#fff;color:#13343f}
+.langtoggle.scrolled button.active{background:var(--accent);color:#fff}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;color:#fff;background:#13343f}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.42;filter:saturate(1.05)}
+.hero-grad{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,28,34,.55),rgba(10,28,34,.82))}
+.hero-inner{position:relative;padding:64px 0 52px}
+.eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#cfe3da;font-weight:600;margin-bottom:14px}
+.hero h1{font-size:clamp(32px,5.5vw,56px);line-height:1.05;margin-bottom:16px}
+.hero .sub{font-size:17px;color:#e8efec;max-width:580px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(4px);padding:9px 15px;border-radius:999px;font-size:13.5px;font-weight:500}
+
+/* SECTION */
+section{padding:40px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:14px;margin-bottom:20px;flex-wrap:wrap}
+.sec-head h2{font-size:27px}
+.sec-head p{margin:0;color:var(--ink2);font-size:14px}
+
+/* HEADS UP */
+.heads{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:6px 22px 18px;margin-top:-34px;position:relative;z-index:3}
+.heads h3{font-size:18px;padding:18px 0 4px;display:flex;align-items:center;gap:9px}
+.heads .lead{color:var(--ink2);font-size:13.5px;margin:0 0 12px}
+.flaglist{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.flag{border-radius:14px;padding:12px 14px;font-size:13.5px;line-height:1.55}
+.flag b{display:block;margin-bottom:2px;font-weight:600}
+.f-amber{background:var(--amber-soft);color:#6c460c}
+.f-coral{background:var(--coral-soft);color:#83321a}
+.f-blue{background:var(--blue-soft);color:#15517f}
+.f-green{background:var(--accent-soft);color:#1f5a40}
+
+/* COST */
+.cost-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:12px}
+.cost-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow)}
+.cost-card .lab{font-size:12px;color:var(--ink2);margin-bottom:6px;font-weight:500}
+.cost-card .val{font-size:22px;font-weight:600;font-family:Fraunces,serif}
+.cost-card .sub{font-size:11.5px;color:var(--ink2);margin-top:3px}
+.cost-total{margin-top:14px;background:#13343f;color:#fff;border-radius:16px;padding:18px 22px;display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:8px}
+.cost-total .big{font-size:30px;font-family:Fraunces,serif;font-weight:600}
+.cost-total .note{font-size:12.5px;color:#cfe0d9;max-width:440px}
+
+/* DAY NAV */
+.daynav{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.daynav .wrap{display:flex;gap:6px;overflow-x:auto;padding:10px 20px;scrollbar-width:none}
+.daynav .wrap::-webkit-scrollbar{display:none}
+.daynav a{flex:0 0 auto;font-size:13px;font-weight:500;color:var(--ink2);text-decoration:none;padding:7px 13px;border-radius:999px;border:1px solid transparent;white-space:nowrap}
+.daynav a:hover{background:var(--card);border-color:var(--line);color:var(--ink)}
+
+/* DAY CARD */
+.day{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:22px;overflow:hidden;scroll-margin-top:64px}
+.day-head{display:flex;align-items:center;gap:14px;padding:18px 22px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.day-badge{flex:0 0 auto;width:54px;height:54px;border-radius:14px;background:var(--accent-soft);color:var(--accent);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:600;line-height:1}
+.day-badge .d{font-size:20px;font-family:Fraunces,serif}
+.day-badge .m{font-size:10px;text-transform:uppercase;letter-spacing:.05em;margin-top:2px}
+.day-head .ttl{flex:1;min-width:180px}
+.day-head .ttl h3{font-size:20px}
+.day-head .ttl .wd{font-size:12.5px;color:var(--ink2);font-weight:500;margin-top:2px}
+.drive{flex:0 0 auto;font-size:12.5px;color:var(--ink2);background:var(--bg);border:1px solid var(--line);padding:7px 12px;border-radius:999px;display:flex;align-items:center;gap:6px}
+.day-body{padding:20px 22px}
+.route{font-size:13.5px;color:var(--ink2);margin:0 0 16px;line-height:1.65}
+.routeflag{margin:0 0 16px;border-radius:12px;padding:11px 14px;font-size:13px;line-height:1.55}
+.subhead{font-size:11.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--ink2);margin:18px 0 11px}
+.subhead:first-child{margin-top:0}
+
+/* item grid */
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(208px,1fr));gap:14px}
+.card{position:relative;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:14px;overflow:hidden;cursor:pointer;padding:0;font-family:inherit;transition:transform .14s ease,box-shadow .14s ease;width:100%}
+.card:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:#d8d5cc}
+.card .thumb{aspect-ratio:16/10;background:#dfe6e2 center/cover no-repeat;position:relative}
+.card.noimg .thumb{background:linear-gradient(135deg,#2f7d5b,#13343f)}
+.card.noimg .thumb::after{content:attr(data-name);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:600;padding:10px;text-align:center}
+.card .cbody{padding:11px 13px 13px}
+.card .cname{font-size:14px;font-weight:600;line-height:1.3}
+.card .ctype{font-size:11.5px;color:var(--ink2);margin-top:3px}
+.card .ccost{display:inline-block;margin-top:9px;font-size:11.5px;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:3px 9px;border-radius:999px}
+.pill{position:absolute;top:9px;left:9px;font-size:10.5px;font-weight:600;padding:3px 9px;border-radius:999px;background:rgba(19,52,63,.85);color:#fff;backdrop-filter:blur(3px)}
+.pill.closed{background:rgba(177,74,42,.92)}
+.items.compact{grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:11px}
+.items.compact .card .thumb{aspect-ratio:16/9}
+.items.compact .card .cname{font-size:13px}
+
+/* hotel */
+.hotel{display:flex;gap:16px;background:var(--bg);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;text-align:left;padding:0;font-family:inherit;width:100%;transition:border-color .14s;margin-bottom:10px}
+.hotel:hover{border-color:#cdd6d0}
+.hotel .hthumb{flex:0 0 150px;background:#dfe6e2 center/cover no-repeat;min-height:120px}
+.hotel.noimg .hthumb{background:linear-gradient(135deg,#1d6fb8,#13343f)}
+.hotel .hbody{padding:14px 16px 14px 0;flex:1;min-width:0}
+.hotel .hname{font-size:15px;font-weight:600}
+.hotel .hmeta{font-size:12.5px;color:var(--ink2);margin-top:3px}
+.hotel .hprice{font-size:13px;font-weight:600;color:var(--blue);margin-top:8px}
+.hotel .hpark{font-size:12px;color:var(--ink2);margin-top:7px;display:flex;gap:6px;align-items:flex-start}
+.tag{display:inline-block;font-size:11px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--blue-soft);color:var(--blue);margin-bottom:8px}
+
+/* practical */
+.prac-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.prac{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+.prac h4{margin:0 0 7px;font-size:14px;font-family:Inter,"Noto Serif TC";font-weight:600;display:flex;align-items:center;gap:7px}
+.prac p{margin:0;font-size:13px;color:var(--ink2);line-height:1.6}
+
+/* MODAL */
+.modal-bg{position:fixed;inset:0;background:rgba(15,25,30,.55);backdrop-filter:blur(3px);display:none;align-items:flex-start;justify-content:center;z-index:100;padding:28px 16px;overflow-y:auto}
+.modal-bg.open{display:flex}
+.modal{background:var(--card);border-radius:20px;max-width:620px;width:100%;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.3);animation:pop .18s ease}
+@keyframes pop{from{transform:translateY(10px);opacity:0}to{transform:translateY(0);opacity:1}}
+.modal .mimg{aspect-ratio:16/9;background:#dfe6e2 center/cover no-repeat;position:relative}
+.modal .mimg.noimg{background:linear-gradient(135deg,#2f7d5b,#13343f)}
+.mclose{position:absolute;top:12px;right:12px;width:34px;height:34px;border-radius:50%;border:none;background:rgba(15,25,30,.6);color:#fff;font-size:19px;cursor:pointer;display:flex;align-items:center;justify-content:center;line-height:1}
+.mbody{padding:20px 24px 24px}
+.mbody .mtype{font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--accent)}
+.mbody h3{font-size:23px;margin:5px 0 10px}
+.mbody .mcost{display:inline-block;font-size:13px;font-weight:600;color:var(--ink);background:var(--accent-soft);padding:5px 12px;border-radius:999px;margin-bottom:12px}
+.mbody .mdesc{font-size:14.5px;color:#34393e;line-height:1.7;margin:0 0 14px}
+.mbody .mpark{font-size:13px;color:var(--ink2);background:var(--bg);border:1px solid var(--line);border-radius:11px;padding:10px 13px;margin-bottom:14px;line-height:1.55}
+.mactions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.btn{font-size:13px;font-weight:600;padding:10px 15px;border-radius:11px;text-decoration:none;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.btn:hover{filter:brightness(.97)}
+.mmap{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#eef1ee}
+.mmap iframe{width:100%;height:230px;border:0;display:block}
+
+footer{padding:40px 0 60px;text-align:center;color:var(--ink2);font-size:13px}
+footer .fdot{color:var(--accent)}
+@media(max-width:560px){
+  .hotel{flex-direction:column}
+  .hotel .hthumb{flex:none;width:100%;aspect-ratio:16/9;min-height:0}
+  .hotel .hbody{padding:0 16px 16px}
+  .hero-inner{padding:56px 0 40px}
+}
+</style>
+</head>
+<body>
+
+<div class="langtoggle" id="langToggle">
+  <button data-l="zh">中文</button><button data-l="en">EN</button>
+</div>
+
+<header class="hero">
+  <div class="hero-bg" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Panorama_of_Lake_Bled.jpg/1280px-Panorama_of_Lake_Bled.jpg')"></div>
+  <div class="hero-grad"></div>
+  <div class="wrap hero-inner" id="heroInner"></div>
+</header>
+
+<div class="wrap"><div class="heads" id="heads"></div></div>
+<section id="cost"><div class="wrap" id="costWrap"></div></section>
+<nav class="daynav"><div class="wrap" id="daynav"></div></nav>
+<section style="padding-top:30px"><div class="wrap" id="days"></div></section>
+<section id="practical"><div class="wrap" id="pracWrap"></div></section>
+<footer><div class="wrap" id="footer"></div></footer>
+
+<div class="modal-bg" id="modalBg">
+  <div class="modal" role="dialog" aria-modal="true">
+    <div class="mimg" id="mImg"><button class="mclose" id="mClose" aria-label="Close">×</button></div>
+    <div class="mbody">
+      <div class="mtype" id="mType"></div>
+      <h3 id="mName"></h3>
+      <span class="mcost" id="mCost"></span>
+      <p class="mdesc" id="mDesc"></p>
+      <div class="mpark" id="mPark" style="display:none"></div>
+      <div class="mactions" id="mActions"></div>
+      <div class="mmap" id="mMap"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ===================== STATE ===================== */
+let LANG = 'zh';                       // default Traditional Chinese
+const MNUM = {Mar:3, Apr:4};
+const p = o => (o && o[LANG] != null) ? o[LANG] : (o ? o.en : '');           // UI pick
+const dz = (o,f) => (LANG==='zh' && o[f+'_zh']!=null) ? o[f+'_zh'] : o[f];    // data pick (zh fallback to en)
+
+/* ===================== UI STRINGS ===================== */
+const UI = {
+  hero:{
+    eyebrow:{en:'Slovenia · Spring 2027', zh:'斯洛維尼亞 · 2027 年春'},
+    h1:{en:'Seven friends,<br>one minivan, six days.', zh:'七人同行，<br>一台九座小巴，六天旅程。'},
+    sub:{en:'Ljubljana → Lake Bled → Bohinj → the Soča Valley → Postojna → the Adriatic coast at Piran. Tap any stop for photos, costs, maps and minivan parking.',
+         zh:'Ljubljana → Lake Bled → Bohinj → Soča 河谷 → Postojna → 亞得里亞海濱 Piran。點擊任何景點即可查看照片、費用、地圖與九座車停車資訊。'},
+    stats:{en:['📅 Sun Mar 28 – Sat Apr 3, 2027','👥 7 travelers','🚐 1 nine-seat minivan','🛏️ 6 nights · 4 bases'],
+           zh:['📅 2027年3月28日（日）– 4月3日（六）','👥 7 位旅客','🚐 1 台九座小巴','🛏️ 6 晚 · 4 個落腳點']}
+  },
+  heads:{
+    title:{en:'⚠️ Before you book — verified changes to the original plan', zh:'⚠️ 預訂前必看 — 已核實的行程修正'},
+    lead:{en:'We fact-checked every price, opening date and route for late-March travel. The important ones:',
+          zh:'我們已就三月底出行核實每項價格、開放日期與路線，重點如下：'},
+    flags:[
+      {cls:'f-coral',
+        en:{b:'Vršič Pass is closed in late March', body:'The 1,611 m pass with 50 hairpins is snowed shut until ~late April. Day 3 is now a Soča Valley day instead — and Bohinj→Bovec uses a lowland route.'},
+        zh:{b:'Vršič Pass 三月底封閉', body:'這條海拔 1,611 公尺、有 50 個髮夾彎的山口會積雪封閉至約四月底。第 3 天已改為 Soča 河谷遊覽，Bohinj→Bovec 也改走低地路線。'}},
+      {cls:'f-amber',
+        en:{b:'One vignette, not two', body:'You have a single van, so you need one e-vignette. A tall 9-seater is category 2B ≈ €34 for 7 days from evinjeta.dars.si. Check if the rental already includes it.'},
+        zh:{b:'只需一張電子公路票，不是兩張', body:'你們只有一台車，所以只需一張電子公路票。高車身九座車屬 2B 類，7 天約 €34，可於 evinjeta.dars.si 購買。先確認租車是否已包含。'}},
+      {cls:'f-blue',
+        en:{b:'Pre-book Postojna Cave', body:'Fixed tour slots sell out. Book the date/time online ahead. Cave €33.50, +Predjama combo €47.50 pp.'},
+        zh:{b:'提前預訂 Postojna Cave', body:'導覽場次固定且會售罄，請提前在網上預訂日期時段。洞穴 €33.50，加 Predjama 套票每人 €47.50。'}},
+      {cls:'f-green',
+        en:{b:'Good news for March', body:'Pletna boats to Bled Island still run, the coast is mild & crowd-free, and Boka Waterfall is at peak snowmelt flow. Vintgar Gorge stays closed (reopens April).'},
+        zh:{b:'三月出行的好消息', body:'前往 Bled Island 的 pletna 手划船照常運行，海濱溫和又沒人潮，Boka 瀑布正值融雪水量最大之時。Vintgar Gorge 仍關閉（四月重開）。'}}
+    ]
+  },
+  cost:{
+    h2:{en:'What it costs', zh:'費用一覽'},
+    sub:{en:'Whole group · excludes food & personal spending · prices verified 2025–26, expect small 2027 rises',
+         zh:'全團費用 · 不含餐飲及個人消費 · 價格以 2025–26 年為準，2027 年或略漲'},
+    cards:[
+      {val:'~€500', en:{lab:'🚐 Minivan rental', sub:'9-seat van, 6 days, off-season'}, zh:{lab:'🚐 九座小巴租金', sub:'九座車，6 天，淡季'}},
+      {val:'~€2,100', en:{lab:'🛏️ Lodging (6 nights)', sub:'~€350/night for the group of 7'}, zh:{lab:'🛏️ 住宿（6 晚）', sub:'7 人一晚約 €350'}},
+      {val:'~€100', en:{lab:'⛽ Fuel (~600 km)', sub:'Diesel ~€1.5/L'}, zh:{lab:'⛽ 油費（約 600 公里）', sub:'柴油約 €1.5/公升'}},
+      {val:'~€34', en:{lab:'🎟️ E-vignette ×1', sub:'Category 2B, 7-day'}, zh:{lab:'🎟️ 電子公路票 ×1', sub:'2B 類，7 天'}},
+      {val:'~€100', en:{lab:'🅿️ Parking', sub:'Bled, Piran garage, lots'}, zh:{lab:'🅿️ 停車費', sub:'Bled、Piran 停車場等'}},
+      {val:'~€110<span style="font-size:13px;font-weight:500">/person</span>', valZh:'~€110<span style="font-size:13px;font-weight:500">/人</span>',
+        en:{lab:'🎫 Entry fees', sub:'À la carte — castles, cave, gorges'}, zh:{lab:'🎫 門票', sub:'自選 — 城堡、洞穴、峽谷'}}
+    ],
+    total:{
+      en:{label:'Group estimate (incl. main entries for all 7)', big:'~€3,600',
+          note:'≈ €515 per person. The original plan under-counted lodging for 7 people — three hotel rooms (or a big apartment) per night is the realistic cost. Book the minivan now for spring.'},
+      zh:{label:'全團估算（含 7 人主要門票）', big:'~€3,600',
+          note:'每人約 €515。原計劃低估了 7 人的住宿費 — 每晚三間客房（或一間大型公寓）才是實際開銷。請及早預訂春季的小巴。'}
+    }
+  },
+  subhead:{ main:{en:'Main stops', zh:'主要景點'}, more:{en:'More in this area', zh:'周邊更多'}, sleep:{en:'Where you sleep', zh:'住宿'} },
+  badge:{ extra:{en:'Extra', zh:'額外'}, closed:{en:'Closed in March', zh:'三月關閉'}, rec:{en:' · recommended', zh:' · 推薦'} },
+  tag:{ hotel:{en:'Hotel', zh:'酒店'}, apartment:{en:'Apartment', zh:'公寓'}, stay:{en:'Stay', zh:'住宿'} },
+  modal:{ info:{en:'More info ↗', zh:'更多資訊 ↗'}, book:{en:'View / book ↗', zh:'查看 / 預訂 ↗'},
+          maps:{en:'📍 Open in Google Maps', zh:'📍 在 Google 地圖開啟'}, park:{en:'Parking', zh:'停車'} },
+  prac:{
+    h2:{en:'Good to know', zh:'實用須知'}, sub:{en:'Driving, weather & the minivan', zh:'駕駛、天氣與小巴'},
+    cards:[
+      {en:{h4:'🚐 Driving a 9-seat van', p:'A 9-seater is a normal category-B passenger vehicle — no bus licence needed. It’s tall, though: many covered city garages cap at ~2.0–2.2 m, so favour open-air lots. Soča Valley roads are paved but narrow and winding — take hairpins slowly.'},
+       zh:{h4:'🚐 駕駛九座小巴', p:'九座車屬一般 B 類客車 — 不需巴士駕照。但車身較高：許多室內停車場限高約 2.0–2.2 公尺，建議選露天停車場。Soča 河谷道路鋪設良好但狹窄多彎 — 過髮夾彎請慢行。'}},
+      {en:{h4:'❄️ Winter tyres & passes', p:'Slovenia’s winter-equipment law runs to 15 March, but late-March snow at altitude still triggers it. Confirm the van has winter/all-season tyres and carries chains. Assume Vršič Pass is closed; check live conditions before any mountain detour.'},
+       zh:{h4:'❄️ 雪胎與山口', p:'斯洛維尼亞冬季裝備法例至 3 月 15 日，但三月底高海拔積雪仍受規範。請確認小巴配備冬季／四季胎並備有防滑鏈。假設 Vršič Pass 已封閉；任何山路繞行前先查看即時路況。'}},
+      {en:{h4:'🌤️ March/April weather', p:'Alps & lakes: highs ~7–11 °C, possible snow up high. Coast at Piran: milder, ~13–15 °C. Pack warm layers, a waterproof jacket and grippy walking shoes — some trail steps may be icy.'},
+       zh:{h4:'🌤️ 三、四月天氣', p:'阿爾卑斯山與湖區：最高約 7–11°C，高處可能有雪。Piran 海濱：較溫和，約 13–15°C。請帶保暖衣物、防水外套及防滑步行鞋 — 部分步道台階可能結冰。'}},
+      {en:{h4:'📱 Apps & money', p:'Get the DARS e-vignette (evinjeta.dars.si), EasyPark for parking, and offline Google Maps for Slovenia. Euro currency; cards widely accepted, but bring cash for small kiosks, bell towers and the Piran ferry shuttle.'},
+       zh:{h4:'📱 App 與貨幣', p:'下載 DARS 電子公路票（evinjeta.dars.si）、EasyPark 停車繳費，以及斯洛維尼亞離線 Google 地圖。使用歐元；多數可刷卡，但小攤、鐘樓及 Piran 接駁車請備現金。'}},
+      {en:{h4:'🎫 Book ahead', p:'Lock the Postojna Cave tour slot and confirm lodging that fits 7 (3 rooms or a 3-bedroom apartment) early. Phone the Piran Fornače garage to confirm height clearance for the van before relying on it.'},
+       zh:{h4:'🎫 提前預訂', p:'及早鎖定 Postojna Cave 導覽場次，並確認可容納 7 人的住宿（3 間客房或 3 房公寓）。在依賴 Piran Fornače 停車場前，先致電確認小巴的限高。'}},
+      {en:{h4:'🥾 Tolmin Gorge & trails', p:'Tolmin Gorge typically opens ~late March — verify it’s open for your dates. Several waterfall kiosks (Kozjak, Mostnica) are unstaffed in March, so entry is often free but paths can be icy.'},
+       zh:{h4:'🥾 Tolmin Gorge 與步道', p:'Tolmin Gorge 通常於三月底開放 — 請確認你們的日期是否已開。部分瀑布售票亭（Kozjak、Mostnica）三月無人駐守，因此常可免費進入，但步道可能結冰。'}}
+    ]
+  },
+  footer:{en:'Made for the Slovenia crew ● 28 Mar – 3 Apr 2027 ● Prices & opening dates verified for late-March travel; double-check on official sites before booking.',
+          zh:'為斯洛維尼亞旅行團製作 ● 2027年3月28日–4月3日 ● 價格與開放日期已就三月底出行核實；預訂前請再於官方網站確認。'}
+};
+
+/* ===================== IMAGES ===================== */
+const IMG = {
+  ljCastle:"https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Castle_of_Ljubljana_%2815%29.jpg/1280px-Castle_of_Ljubljana_%2815%29.jpg",
+  triple:"https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Triple_Bridge_and_Preseren_Square_fron_the_Ljubljanica.jpg/1280px-Triple_Bridge_and_Preseren_Square_fron_the_Ljubljanica.jpg",
+  stari:"https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Ljubljana_-_Stari_trg_%2815203499053%29.jpg/1280px-Ljubljana_-_Stari_trg_%2815203499053%29.jpg",
+  dragon:"https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Dragon_Bridge%2C_Ljubljana%2C_20240502_1822_7810.jpg/1280px-Dragon_Bridge%2C_Ljubljana%2C_20240502_1822_7810.jpg",
+  cathedral:"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Ljubljana_Cathedral_cupola_%28Slovenia%29.jpg/1280px-Ljubljana_Cathedral_cupola_%28Slovenia%29.jpg",
+  bled:"https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Panorama_of_Lake_Bled.jpg/1280px-Panorama_of_Lake_Bled.jpg",
+  bledIsland:"https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Bled_Island_and_Bled_Castle%2C_Slovenia%2C_20240504_0908_8342.jpg/1280px-Bled_Island_and_Bled_Castle%2C_Slovenia%2C_20240504_0908_8342.jpg",
+  bledCastle:"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Bled_Castle_05.jpg/1280px-Bled_Castle_05.jpg",
+  osojnica:"https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Abstieg_von_Mala_Osojnica_%2851580237027%29.jpg/1280px-Abstieg_von_Mala_Osojnica_%2851580237027%29.jpg",
+  bohinj:"https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Bohinj_lake_panorama.jpg/1280px-Bohinj_lake_panorama.jpg",
+  bohinjChurch:"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Rib%C4%8Dev_Laz%2C_Bohinj_-_cerkev_sv._Janeza_Krstnika_in_kamniti_lo%C4%8Dni_most.jpg/1280px-Rib%C4%8Dev_Laz%2C_Bohinj_-_cerkev_sv._Janeza_Krstnika_in_kamniti_lo%C4%8Dni_most.jpg",
+  savica:"https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Savica_Fall.jpg/960px-Savica_Fall.jpg",
+  mostnica:"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Mostnica_Gorge_%2814687523984%29.jpg/1280px-Mostnica_Gorge_%2814687523984%29.jpg",
+  vogel:"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/2025_Bohinj_Lake_seen_from_Vogel_cable_car_%28nihalka%29.jpg/1280px-2025_Bohinj_Lake_seen_from_Vogel_cable_car_%28nihalka%29.jpg",
+  soca:"https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Soca_river_in_Kobarid_%2813%29.jpg/1280px-Soca_river_in_Kobarid_%2813%29.jpg",
+  tolmin:"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Tolmin_Gorges_in_Slovenia.jpg/1280px-Tolmin_Gorges_in_Slovenia.jpg",
+  greatSoca:"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Velika_korita_Soce_%281%29.jpg/1280px-Velika_korita_Soce_%281%29.jpg",
+  boka:"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Boka_Waterfall%2C_Slovenia_%2815996635505%29.jpg/1280px-Boka_Waterfall%2C_Slovenia_%2815996635505%29.jpg",
+  kobarid:"https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Gregorciceva_10_in_Kobarid_%281%29.jpg/1280px-Gregorciceva_10_in_Kobarid_%281%29.jpg",
+  kozjak:"https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Veliki_Kozjak_waterfall_03.jpg/1280px-Veliki_Kozjak_waterfall_03.jpg",
+  vrsic:"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Vr%C5%A1i%C4%8D_serpentina.jpg/1280px-Vr%C5%A1i%C4%8D_serpentina.jpg",
+  postojna:"https://upload.wikimedia.org/wikipedia/commons/7/72/Burger_PostojnskaJama.jpg",
+  predjama:"https://upload.wikimedia.org/wikipedia/commons/7/78/Predjama_Castle%2C_Slovenia%2C_20240502_0831_7409.jpg",
+  piran:"https://upload.wikimedia.org/wikipedia/commons/e/e0/Piran_-_panoramio.jpg",
+  tartini:"https://upload.wikimedia.org/wikipedia/commons/1/1e/Piran_Tartini_Square.jpg",
+  stGeorge:"https://upload.wikimedia.org/wikipedia/commons/1/1b/St._George%27s_Parish_Church%2C_Piran%2C_Slovenia%2C_20240504_1450_8528.jpg",
+  piranWalls:"https://upload.wikimedia.org/wikipedia/commons/7/75/Piran_city_walls_SW.jpg",
+  secovlje:"https://upload.wikimedia.org/wikipedia/commons/3/37/Se%C4%8Doveljske_soline_%28Slovenija%29_-_solinarski_vozi%C4%8Dek.jpg",
+  strunjan:"https://upload.wikimedia.org/wikipedia/commons/1/1a/Mesecev_zaliv_-_panoramio.jpg",
+  koper:"https://upload.wikimedia.org/wikipedia/commons/0/0b/Koper_%28Titov_trg%29_-_lo%C5%BEa_in_stolnica.jpg",
+  portoroz:"https://upload.wikimedia.org/wikipedia/commons/d/dd/Portoroz_%288765425181%29.jpg"
+};
+
+/* ===================== TRIP DATA ===================== */
+const DAYS = [
+{
+  d:"28", m:"Mar", wd:"Sunday · arrival", wd_zh:"週日 · 抵達",
+  title:"Land at LJU & settle in Ljubljana", title_zh:"抵達 LJU，入住 Ljubljana",
+  drive:"LJU airport → Ljubljana · ~27 km · 30 min", drive_zh:"LJU 機場 → Ljubljana · 約 27 公里 · 30 分鐘",
+  route:"Flight lands <b>7:25 PM</b>. Collect the minivan, buy the e-vignette at the airport petrol station or online, and drive into the city. Keep tonight easy — grab a late dinner along the Ljubljanica riverfront in the Stari trg area and sleep off the jet lag.",
+  route_zh:"航班於 <b>晚上 7:25</b> 降落。取車、在機場油站或網上購買電子公路票，然後駛入市區。今晚從簡 — 到 Stari trg 一帶的 Ljubljanica 河畔吃頓晚餐，好好倒時差。",
+  routeflag:{cls:"f-green", html:"🅿️ <b>Easy.</b> Old town is pedestrian-only — park at the hotel and walk. Pick a stay with its own open-air parking so the tall van isn’t stuck under a low garage.",
+    html_zh:"🅿️ <b>輕鬆。</b> 舊城僅限步行 — 把車停在酒店再步行。選擇有自家露天停車場的住宿，免得高車身的小巴卡在低矮車庫。"},
+  items:[],
+  hotels:[
+    {name:"Adora Hotel", type:"hotel", type_zh:"酒店", main:true, img:IMG.stari, link:"https://www.adorahotel.si/", coords:"46.0470,14.5085",
+     meta:"Boutique 3★ at the foot of the castle, walkable to everything", meta_zh:"城堡腳下的精品 3★，步行可達各處",
+     price:"~€330–430/night for 3 rooms (sleeps 7), breakfast incl.", price_zh:"3 間客房每晚約 €330–430（可住 7 人），含早餐",
+     park:"Limited private parking on request (~€15–20/day) — confirm the 9-seat van fits, or use a nearby open-air P+R.", park_zh:"可預約少量私人車位（每日約 €15–20）— 確認九座小巴能停，或使用附近露天 P+R。",
+     desc:"A small, well-rated boutique hotel right at the base of the castle hill in the old town — an ideal first-night base, steps from the Triple Bridge and riverfront. For 7 people book three rooms (e.g. 2 doubles + 1 triple).",
+     desc_zh:"位於舊城城堡山腳、評價極佳的小型精品酒店 — 理想的首夜落腳點，步行即達 Triple Bridge 與河畔。7 人可訂三間客房（如 2 雙人＋1 三人）。"},
+    {name:"3-bedroom city apartment", name_zh:"市中心 3 房公寓", type:"apartment", type_zh:"公寓", img:IMG.triple, link:"https://www.booking.com/apartments/city/si/ljubljana.html", coords:"46.0500,14.5060",
+     meta:"Whole apartment for 7 — best value, with a kitchen", meta_zh:"整套公寓供 7 人 — 最超值，附廚房",
+     price:"~€250–380/night for the group", price_zh:"全團每晚約 €250–380",
+     park:"Choose a listing with a dedicated open-air space or garage; otherwise use P+R Dolgi most (cheap, secure, bus into centre).", park_zh:"選擇附專屬露天車位或車庫的房源；否則使用 P+R Dolgi most（便宜、安全、有巴士進市中心）。",
+     desc:"For a group of 7, one 3-bedroom central apartment keeps everyone together and usually beats three hotel rooms on price. Filter Booking for an entire place, 7 guests, with parking.",
+     desc_zh:"7 人而言，一套市中心 3 房公寓能讓大家同住，且通常比三間酒店客房便宜。在 Booking 篩選整套、7 位住客、附停車的房源。"}
+  ]
+},
+{
+  d:"29", m:"Mar", wd:"Monday · Day 1", wd_zh:"週一 · 第 1 天",
+  title:"Ljubljana morning → Lake Bled", title_zh:"上午 Ljubljana → 午後 Lake Bled",
+  drive:"Ljubljana → Bled · ~55 km · 1 hr", drive_zh:"Ljubljana → Bled · 約 55 公里 · 1 小時",
+  route:"Spend the morning in Ljubljana’s walkable old town, then drive to Bled after lunch. Afternoon at the lake: stroll the shore, take a pletna boat to the island, and climb to the castle for the classic view.",
+  route_zh:"上午漫步 Ljubljana 適合步行的舊城，午餐後驅車前往 Bled。下午在湖邊：沿岸散步、搭 pletna 手划船登島，再登上城堡飽覽經典湖景。",
+  routeflag:{cls:"f-amber", html:"🅿️ <b>Bled — moderate.</b> Use lot P03 (central, 199 spaces) or P11 by the castle, both €2.50/hr for a van (caravans/buses pay more — a 9-seater is a car). Off-season is far easier than summer. Skip Vintgar Gorge — closed until April.",
+    html_zh:"🅿️ <b>Bled — 中等。</b> 使用 P03（市中心，199 個車位）或城堡旁的 P11，小巴每小時 €2.50（露營車／巴士更貴 — 九座車算客車）。淡季比夏天輕鬆得多。略過 Vintgar Gorge — 四月前關閉。"},
+  items:[
+    {name:"Ljubljana Castle", type:"Hilltop castle & funicular", type_zh:"山頂城堡與纜車", main:true, img:IMG.ljCastle, link:"https://www.ljubljanskigrad.si/en/plan-your-visit/price-list/", coords:"46.0489,14.5089",
+     cost:"€15 castle · €19 with funicular return", cost_zh:"€15 城堡 · €19 含纜車往返",
+     desc:"A restored fortress over the city with a viewing tower, history & puppetry museums, and the best panorama of the old town and (on clear days) the Alps. Walk up, or ride the funicular (€6 return). Quiet and uncrowded off-season.",
+     desc_zh:"俯瞰全城的修復古堡，設有瞭望塔、歷史與木偶博物館，並坐擁舊城（晴天可見阿爾卑斯山）最佳全景。可步行上山，或搭纜車（往返 €6）。淡季清靜不擠。"},
+    {name:"Triple Bridge", type:"Plečnik’s landmark bridge", type_zh:"Plečnik 的地標橋", main:true, img:IMG.triple, link:"https://www.visitljubljana.com/en/poi/triple-bridge", coords:"46.0515,14.5060", cost:"Free", cost_zh:"免費",
+     desc:"Jože Plečnik’s iconic trio of spans (1932) linking Prešeren Square to the old town — the photogenic heart of the city, free to cross any time.",
+     desc_zh:"Jože Plečnik 設計的標誌性三聯橋（1932 年），連接 Prešeren 廣場與舊城 — 城市中最上鏡的核心地帶，隨時免費通行。"},
+    {name:"Old Town stroll (Stari trg)", type:"Historic pedestrian street", type_zh:"歷史步行街", main:true, img:IMG.stari, link:"https://www.visitljubljana.com/en/visitors/explore-the-region/sightseeing/old-town", coords:"46.0479,14.5066", cost:"Free", cost_zh:"免費",
+     desc:"A car-free Baroque street under the castle, lined with pastel townhouses, cafés, the Town Hall and Robba Fountain. Links Mestni trg, Stari trg and Gornji trg — lovely and quiet in the off-season.",
+     desc_zh:"城堡下方一條禁車的巴洛克街道，兩旁是粉彩樓房、咖啡館、市政廳與 Robba 噴泉，串連 Mestni trg、Stari trg 與 Gornji trg — 淡季尤其恬靜怡人。"},
+    {name:"Lake Bled shore walk", type:"Flat 6 km lakeside loop", type_zh:"平坦的 6 公里環湖路", main:true, img:IMG.bled, link:"https://www.bled.si/en/what-to-see-do/attractions/", coords:"46.3625,14.0930", cost:"Free", cost_zh:"免費",
+     desc:"A mostly paved, flat path circling the lake (~6 km, 1.5–2 hrs) with ever-changing views of the island, castle and Alps. The signature Bled experience and free year-round.",
+     desc_zh:"環湖一圈、大致鋪設平坦的步道（約 6 公里、1.5–2 小時），沿途湖島、城堡與阿爾卑斯山景不斷變換。Bled 的招牌體驗，全年免費。"},
+    {name:"Bled Island & pletna boat", type:"Island church by rowed boat", type_zh:"搭手划船登島教堂", main:true, img:IMG.bledIsland, link:"https://www.bled.si/en/what-to-see-do/attractions/2/1/", coords:"46.3625,14.0883",
+     cost:"Boat ~€20–25 pp · island/church €12 pp", cost_zh:"船 每人約 €20–25 · 島／教堂 每人 €12",
+     desc:"Slovenia’s only island holds a 17th-c. pilgrimage church with a ‘wishing bell’ — ring it three times for a wish. Cross on a hand-rowed pletna boat (still running in late March, weather permitting; ~40 min on the island).",
+     desc_zh:"斯洛維尼亞唯一的島嶼上有一座 17 世紀朝聖教堂與「許願鐘」 — 敲三下許願。乘坐手划 pletna 船登島（三月底天氣許可仍運行；島上約停留 40 分鐘）。"},
+    {name:"Bled Castle", type:"Clifftop castle & museum", type_zh:"崖頂城堡與博物館", main:true, img:IMG.bledCastle, link:"https://www.blejski-grad.si/en/plan-your-visit/price-list/", coords:"46.3692,14.1006", cost:"€20 pp", cost_zh:"每人 €20",
+     desc:"Slovenia’s oldest castle (first mentioned 1011), perched on a 130 m crag with a museum, chapel, working printing press, wine cellar and the definitive terrace view over lake and island. Open year-round. (Group rate needs 10+, so 7 pay individual.)",
+     desc_zh:"斯洛維尼亞最古老的城堡（最早見於 1011 年），矗立於 130 公尺峭壁之上，設有博物館、小教堂、運作中的印刷機、酒窖，以及俯瞰湖島的絕佳露台。全年開放。（團體價需 10 人以上，故 7 人按個人價。）"},
+    {name:"Dragon Bridge", type:"Art Nouveau dragon bridge", type_zh:"新藝術風格龍橋", extra:true, img:IMG.dragon, link:"https://en.wikipedia.org/wiki/Dragon_Bridge_(Ljubljana)", coords:"46.0518,14.5108", cost:"Free", cost_zh:"免費",
+     desc:"Guarded by four winged dragons — the symbol of Ljubljana — this 1901 bridge is a quick, photogenic stop by the Central Market.",
+     desc_zh:"由四條帶翼飛龍 — Ljubljana 的象徵 — 守護的 1901 年橋樑，就在中央市場旁，是快速又上鏡的一站。"},
+    {name:"St Nicholas Cathedral", type:"Baroque cathedral", type_zh:"巴洛克主教座堂", extra:true, img:IMG.cathedral, link:"https://www.visitljubljana.com/en/poi/cathedral-of-st-nicholas", coords:"46.0511,14.5079", cost:"Free", cost_zh:"免費",
+     desc:"An 18th-c. Baroque church by the market with illusionistic ceiling frescoes and modern bronze doors made for Pope John Paul II’s 1996 visit. Central and quick to combine with the Dragon Bridge.",
+     desc_zh:"市場旁一座 18 世紀巴洛克教堂，以錯視天頂壁畫及為教宗若望保祿二世 1996 年到訪而製的銅門聞名。位置中心，可與龍橋一併遊覽。"},
+    {name:"Mala Osojnica viewpoint", type:"Steep ‘postcard view’ hike", type_zh:"陡峭的「明信片視角」健行", extra:true, img:IMG.osojnica, link:"https://www.moonhoneytravel.com/mala-osojnica-ojstrica-lake-bled/", coords:"46.3608,14.0820", cost:"Free", cost_zh:"免費",
+     desc:"A steep 30–45 min climb (forest path + metal stair-ladders) to ~685 m for the famous elevated view over the whole lake. Sturdy shoes essential — can be slippery or icy in late March.",
+     desc_zh:"一段陡峭的 30–45 分鐘攀登（林徑加金屬階梯）登上約 685 公尺，換來俯瞰整座湖的著名高角度景致。務必穿防滑鞋 — 三月底可能濕滑或結冰。"},
+    {name:"Bled cream cake (kremšnita)", type:"Signature local dessert", type_zh:"招牌在地甜點", extra:true, img:IMG.bledIsland, link:"https://www.smon.si/", coords:"46.3699,14.1140", cost:"~€4 per slice", cost_zh:"每件約 €4",
+     desc:"The original Blejska kremšnita — a vanilla-custard & cream slice invented at the Park Hotel in 1953. Best at Slaščičarna Šmon in the centre (often rated the best) or lakeside Café Park (the ‘original’, with lake views).",
+     desc_zh:"正宗 Blejska kremšnita — 1953 年在 Park Hotel 發明的香草卡士達奶油千層。中心的 Slaščičarna Šmon（常被評為最佳）或湖畔的 Café Park（「原創店」，可賞湖景）最值得一試。"}
+  ],
+  hotels:[
+    {name:"Hotel Lovec (Best Western Premier)", type:"hotel", type_zh:"酒店", main:true, img:IMG.bled, link:"https://www.lovechotel.com/", coords:"46.3686,14.1099",
+     meta:"4★ a short walk above the lake, pool & spa", meta_zh:"4★，步行即達湖邊，設泳池與水療",
+     price:"~€330–450/night for 3 rooms, breakfast incl.", price_zh:"3 間客房每晚約 €330–450，含早餐",
+     park:"On-site open-air car park — no height issue for the van. Reserve a space given its size.", park_zh:"設自家露天停車場 — 小巴無限高問題。車身較大，建議預留車位。",
+     desc:"A reliable 4★ with lake proximity, restaurant and spa. For 7, book three rooms or family suites with two separate rooms.",
+     desc_zh:"可靠的 4★ 酒店，鄰近湖邊，設餐廳與水療。7 人可訂三間客房，或設兩間獨立睡房的家庭套房。"},
+    {name:"Bled apartment-house", name_zh:"Bled 多睡房公寓", type:"apartment", type_zh:"公寓", img:IMG.bledCastle, link:"https://www.booking.com/city/si/bled.html", coords:"46.3640,14.1130",
+     meta:"Multi-bedroom apartments sleeping 6–8, free parking", meta_zh:"多睡房公寓可住 6–8 人，免費停車",
+     price:"~€220–340/night for the group", price_zh:"全團每晚約 €220–340",
+     park:"These properties advertise free front-of-entrance open-air parking — the easiest option for a 9-seat van.", park_zh:"這類房源標榜門前免費露天停車 — 對九座小巴最方便。",
+     desc:"Apartment clusters like Apartments Svetina / Gaja offer multi-bedroom units or a group of apartments in one booking — great value and van-friendly for a self-driving group of 7.",
+     desc_zh:"如 Apartments Svetina／Gaja 等公寓群，可一次預訂多睡房單位或一組公寓 — 對 7 人自駕團而言超值又方便停車。"}
+  ]
+},
+{
+  d:"30", m:"Mar", wd:"Tuesday · Day 2", wd_zh:"週二 · 第 2 天",
+  title:"Bled → Bohinj → the Soča Valley (Bovec)", title_zh:"Bled → Bohinj → Soča 河谷（Bovec）",
+  drive:"Bled → Bohinj → Bovec · ~90–110 km · 2.5–3 hrs", drive_zh:"Bled → Bohinj → Bovec · 約 90–110 公里 · 2.5–3 小時",
+  route:"Morning at Lake Bohinj — quieter and wilder than Bled — then the long scenic drive over to Bovec, your base for two nights in the Soča Valley.",
+  route_zh:"上午遊覽 Lake Bohinj — 比 Bled 更寧靜原始 — 隨後沿風景路線長途駛往 Bovec，在 Soča 河谷落腳兩晚。",
+  routeflag:{cls:"f-coral", html:"🚐 <b>Hardest driving leg.</b> Vršič Pass is closed, so route via Petrovo Brdo / Soriška Planina → Tolmin → up the Soča to Bovec (≈2.5 hrs of winding valley road), or the lowland Predel route via Italy. Drive it in daylight and allow extra time.",
+    html_zh:"🚐 <b>最難開的一段。</b> Vršič Pass 封閉，因此改經 Petrovo Brdo／Soriška Planina → Tolmin → 沿 Soča 上行至 Bovec（約 2.5 小時蜿蜒河谷路），或經意大利的低地 Predel 路線。請在日間行駛並預留充裕時間。"},
+  items:[
+    {name:"Lake Bohinj", type:"Slovenia’s largest lake", type_zh:"斯洛維尼亞最大的湖", main:true, img:IMG.bohinj, link:"https://www.bohinj.si/en/lake-bohinj/", coords:"46.2783,13.8786", cost:"Free (parking ~€3–5)", cost_zh:"免費（停車約 €3–5）",
+     desc:"A glacial lake inside Triglav National Park, far quieter than Bled. A flat ~12 km loop circles the shore; in late March it’s snow-fringed, calm and nearly empty.",
+     desc_zh:"Triglav 國家公園內的冰川湖，比 Bled 寧靜得多。平坦的環湖路約 12 公里；三月底湖畔積雪、湖面平靜、幾乎無人。"},
+    {name:"Savica Waterfall", type:"Dramatic A-shaped falls", type_zh:"壯觀的 A 字形瀑布", main:true, img:IMG.savica, link:"https://www.bohinj.si/en/savica-waterfall/", coords:"46.2942,13.7861", cost:"€3 pp (low season)", cost_zh:"每人 €3（淡季）",
+     desc:"A 78 m fall at the head of the valley, reached by a stepped path (~20–30 min up). Accessible year-round but steps can be icy in late March — take care.",
+     desc_zh:"河谷盡頭一道 78 公尺瀑布，沿石階步道（上行約 20–30 分鐘）可達。全年可訪，但三月底台階可能結冰 — 請小心。"},
+    {name:"Church of St John the Baptist", type:"Iconic Bohinj photo spot", type_zh:"Bohinj 經典拍照點", extra:true, img:IMG.bohinjChurch, link:"https://www.bohinj.si/en/church-of-st-john-the-baptist/", coords:"46.2778,13.8869", cost:"Free (exterior)", cost_zh:"免費（外觀）",
+     desc:"A 700-year-old church beside the stone arch bridge at the lake’s outflow — the single most photographed view in Bohinj, with notable Gothic frescoes inside.",
+     desc_zh:"湖泊出水口石拱橋旁一座 700 年歷史的教堂 — Bohinj 最上鏡的一景，內有珍貴哥德式壁畫。"},
+    {name:"Vogel cable car", type:"Cable car to 1,535 m viewpoint", type_zh:"登 1,535 公尺觀景台的纜車", extra:true, img:IMG.vogel, link:"https://vogel.si/en/price-list-winter1/", coords:"46.2603,13.8401", cost:"€33 adult return", cost_zh:"成人往返 €33",
+     desc:"A steep cable car to a panoramic plateau over the lake with views to Triglav. Runs through the winter ski season (to early May), weather permitting.",
+     desc_zh:"陡峭纜車直上俯瞰湖泊、可遠眺 Triglav 的觀景高原。冬季滑雪季（至五月初）運行，視天氣而定。"},
+    {name:"Mostnica Gorge", type:"Emerald gorge walk", type_zh:"翡翠峽谷步道", extra:true, img:IMG.mostnica, link:"https://www.bohinj.si/en/mostnica-gorge-and-voje-valley/", coords:"46.3047,13.8989", cost:"~€3–5 (often free in March)", cost_zh:"約 €3–5（三月常免費）",
+     desc:"A 2 km gorge of sculpted pools and rock arches from the Devil’s Bridge near Stara Fužina. The kiosk is usually unstaffed in late March (so often free), but the path can be icy — check before going.",
+     desc_zh:"從 Stara Fužina 附近的「魔鬼橋」起步、長 2 公里的峽谷，遍佈雕琢的水潭與岩拱。三月底售票亭通常無人（故常免費），但步道可能結冰 — 出發前請查看。"}
+  ],
+  hotels:[
+    {name:"Hotel Sanje ob Soči", type:"hotel + apartments", type_zh:"酒店＋公寓", main:true, img:IMG.soca, link:"https://sanjeobsoci.com/?lang=en", coords:"46.3372,13.5556",
+     meta:"Modern apartments (kitchen + balcony) and rooms in Bovec — best fit for 7", meta_zh:"Bovec 的現代公寓（廚房＋陽台）與客房 — 最適合 7 人",
+     price:"~€220–320/night for the group · 2 nights", price_zh:"全團每晚約 €220–320 · 2 晚",
+     park:"Free on-site parking — good for the minivan.", park_zh:"設免費自家停車場 — 適合小巴。",
+     desc:"Has 9 apartments plus 9 rooms, so a combo for 7 is easy off-season — book one big apartment, or an apartment plus a twin/triple. Best value and flexibility for a self-catering group.",
+     desc_zh:"擁有 9 間公寓加 9 間客房，淡季要湊出 7 人的組合很容易 — 可訂一間大公寓，或一間公寓加一間雙人／三人房。自炊團最超值、最靈活的選擇。"},
+    {name:"Hotel Mangart Bovec", type:"hotel", type_zh:"酒店", img:IMG.soca, link:"https://hotel-mangart.com/en/price-list/", coords:"46.3389,13.5519",
+     meta:"4★ full-service hotel in Bovec town, breakfast & parking included", meta_zh:"Bovec 鎮上的 4★ 全服務酒店，含早餐與停車",
+     price:"~€300–400/night for 3 rooms · 2 nights", price_zh:"3 間客房每晚約 €300–400 · 2 晚",
+     park:"Free hotel parking — fine for the van.", park_zh:"酒店免費停車 — 適合小巴。",
+     desc:"The reliable full-hotel option if you’d rather not self-cater: book three rooms (e.g. 2 doubles + 1 triple). Balconies, breakfast and parking included.",
+     desc_zh:"若不想自炊，這是可靠的全酒店選擇：訂三間客房（如 2 雙人＋1 三人）。含陽台、早餐與停車。"}
+  ]
+},
+{
+  d:"31", m:"Mar", wd:"Wednesday · Day 3", wd_zh:"週三 · 第 3 天",
+  title:"Soča Valley day (the Vršič replacement)", title_zh:"Soča 河谷一日遊（取代 Vršič）",
+  drive:"Local · short hops along the Soča · no hotel change", drive_zh:"當地 · Soča 沿線短途 · 不換酒店",
+  route:"With Vršič closed, spend a full day exploring the emerald Soča Valley from your Bovec base. Snowmelt makes the waterfalls thunderous right now, and the WWI history here is moving. A relaxed, low-driving day.",
+  route_zh:"由於 Vršič 封閉，以 Bovec 為據點用一整天探索翠綠的 Soča 河谷。此時融雪令瀑布氣勢磅礡，當地一戰歷史亦令人動容。是輕鬆、少駕駛的一天。",
+  routeflag:{cls:"f-green", html:"🅿️ <b>Very easy.</b> Small free pull-offs and trailhead lots along the Soča; Kobarid has free street parking. Almost no tourists here in March. Boka and the Great Soča Gorge have small lots — arrive earlier if you can.",
+    html_zh:"🅿️ <b>非常輕鬆。</b> Soča 沿線有免費小停車彎與步道口停車場；Kobarid 有免費路邊停車。三月幾乎沒有遊客。Boka 與 Great Soča Gorge 的停車場較小 — 可以的話早點到。"},
+  items:[
+    {name:"Great Soča Gorge (Velika korita)", type:"Emerald river canyon", type_zh:"翡翠河峽谷", main:true, img:IMG.greatSoca, link:"https://www.soca-valley.com/en/in-search-of-adventure/nature/2020122811445323/the-great-soca-gorge/", coords:"46.3206,13.6489", cost:"Free", cost_zh:"免費",
+     desc:"A ~750 m canyon up to 15 m deep and as narrow as 2 m, crossed by photogenic footbridges on the Bovec–Trenta road. Always open and free; striking with high snowmelt flow in late March.",
+     desc_zh:"Bovec–Trenta 路上一道長約 750 公尺、深達 15 公尺、最窄處僅 2 公尺的峽谷，上跨多座上鏡的步行橋。全年開放免費；三月底融雪水量大時尤其壯觀。"},
+    {name:"Boka Waterfall", type:"Slovenia’s mightiest waterfall", type_zh:"斯洛維尼亞最磅礡的瀑布", main:true, img:IMG.boka, link:"https://www.soca-valley.com/en/in-search-of-adventure/nature/2020122810530277/the-boka-waterfall/", coords:"46.3056,13.4486", cost:"Free", cost_zh:"免費",
+     desc:"A 144 m karst-spring fall bursting straight from the cliff. Late March is its PEAK — snowmelt can push flow to 100 m³/s, making it thunderous. A ~15 min path from the bridge reaches the lower viewpoint.",
+     desc_zh:"一道 144 公尺、自崖壁岩縫噴湧而出的喀斯特泉瀑。三月底是它的巔峰 — 融雪可令水量達每秒 100 立方米，氣勢驚人。自橋邊步行約 15 分鐘可達下方觀景點。"},
+    {name:"Kobarid WWI Museum", type:"Award-winning war museum", type_zh:"獲獎戰爭博物館", main:true, img:IMG.kobarid, link:"https://www.kobariski-muzej.si/en/visit/entry-fee-and-opening-hours/", coords:"46.2461,13.5786", cost:"€8 adult", cost_zh:"成人 €8",
+     desc:"An acclaimed museum on the brutal WWI Isonzo/Soča Front and the Battle of Caporetto, with relief models, photos and artefacts. Open daily year-round — the ideal weather-proof option for a cold or wet day (~1.5 hr visit).",
+     desc_zh:"屢獲殊榮的博物館，講述慘烈的一戰 Isonzo／Soča 戰線與 Caporetto 之役，展有立體地形模型、照片與文物。全年每日開放 — 寒冷或下雨天最理想的室內選擇（約 1.5 小時）。"},
+    {name:"Tolmin Gorge", type:"River gorge loop walk", type_zh:"河峽谷環走", extra:true, img:IMG.tolmin, link:"https://www.soca-valley.com/en/attraction/tolmin-gorges/price-list/", coords:"46.1869,13.7300", cost:"€5 pp · verify it’s open", cost_zh:"每人 €5 · 請確認已開放",
+     desc:"A ~2 km loop with the Devil’s Bridge, the wedged Bear’s Head boulder and a thermal-spring confluence — the southern tip of Triglav NP. Season usually starts ~late March, so confirm it’s open for your dates.",
+     desc_zh:"約 2 公里的環線，途經「魔鬼橋」、卡在岩縫的「熊頭」巨石，以及溫泉匯流處 — Triglav 國家公園最南端。一般約三月底開放，請確認你們的日期是否已開。"},
+    {name:"Kozjak Waterfall", type:"Falls in a rock amphitheatre", type_zh:"岩石圓劇場中的瀑布", extra:true, img:IMG.kozjak, link:"https://www.soca-valley.com/en/in-search-of-adventure/nature/2020122809482088/kozjak-waterfalls/", coords:"46.2533,13.5747", cost:"~€5 (often free in March)", cost_zh:"約 €5（三月常免費）",
+     desc:"A 15 m fall dropping into a striking circular cavern, ~30 min walk from the Napoleon Bridge near Kobarid. Kiosk usually closed in late March (entry then free); the final cable-assisted section can be icy.",
+     desc_zh:"一道 15 公尺瀑布跌入醒目的圓形岩穴，自 Kobarid 附近的 Napoleon 橋步行約 30 分鐘。三月底售票亭通常關閉（故常免費）；最後一段附繩索的路可能結冰。"},
+    {name:"Vršič Pass & Russian Chapel", type:"High alpine pass — likely closed", type_zh:"高山山口 — 很可能封閉", closed:true, img:IMG.vrsic, link:"https://www.erjavcevakoca.com/road-conditions-over-vrsic-pass/", coords:"46.4339,13.7472", cost:"Free road · check status", cost_zh:"道路免費 · 請查路況",
+     desc:"Slovenia’s highest road pass (1,611 m, ~50 hairpins) with the wooden Russian Chapel built by WWI POWs. EXPECT IT CLOSED in late March — snow and avalanche risk keep it shut until ~late April. Only attempt if live road conditions say open; otherwise enjoy the valley.",
+     desc_zh:"斯洛維尼亞最高的山口公路（1,611 公尺、約 50 個髮夾彎），路邊有一戰戰俘所建的木造 Russian Chapel。三月底預期封閉 — 積雪與雪崩風險使其關閉至約四月底。僅在即時路況顯示開放時才嘗試；否則安心遊覽河谷。"}
+  ],
+  hotels:[
+    {name:"Same Bovec base (night 2)", name_zh:"同一 Bovec 住宿（第二晚）", type:"hotel", type_zh:"住宿", main:true, img:IMG.soca, link:"https://sanjeobsoci.com/?lang=en", coords:"46.3372,13.5556",
+     meta:"Hotel Sanje ob Soči / Hotel Mangart — second night", meta_zh:"Hotel Sanje ob Soči／Hotel Mangart — 第二晚",
+     price:"included in the 2-night Bovec stay", price_zh:"已含於 Bovec 兩晚住宿",
+     park:"Free on-site parking.", park_zh:"免費自家停車。",
+     desc:"No packing today — you’re staying put in Bovec for the second night. See Day 2 for the two recommended options.",
+     desc_zh:"今天不用收拾行李 — 在 Bovec 連住第二晚。兩個推薦選擇見第 2 天。"}
+  ]
+},
+{
+  d:"01", m:"Apr", wd:"Thursday · Day 4", wd_zh:"週四 · 第 4 天",
+  title:"Bovec → Postojna Cave → Piran", title_zh:"Bovec → Postojna Cave → Piran",
+  drive:"Bovec → Postojna → Piran · ~160 km · ~2.5 hrs driving", drive_zh:"Bovec → Postojna → Piran · 約 160 公里 · 約 2.5 小時車程",
+  route:"Leave Bovec early. Tour the vast Postojna Cave (and the cliff-set Predjama Castle), then drop down to the Adriatic and the Venetian old town of Piran for two nights.",
+  route_zh:"一早離開 Bovec。遊覽宏大的 Postojna Cave（以及嵌在崖壁上的 Predjama Castle），然後南下亞得里亞海，入住威尼斯風格舊城 Piran 兩晚。",
+  routeflag:{cls:"f-coral", html:"🚐 <b>Piran needs planning.</b> The old town is car-free — even the van can’t enter. Park at the Fornače garage (~€3.40/hr, ~€29/day) + shuttle, OR an open-air lot. ⚠️ Garage height isn’t published; phone ahead (+386 5 676 71 14) to confirm clearance for the tall van.",
+    html_zh:"🚐 <b>Piran 需提前規劃。</b> 舊城禁止車輛 — 連小巴也不能進。停在 Fornače 停車場（約每小時 €3.40、每日約 €29）再搭接駁車，或停露天停車場。⚠️ 車庫限高未公佈；請先致電（+386 5 676 71 14）確認高車身小巴能否進入。"},
+  items:[
+    {name:"Postojna Cave", type:"Show cave with underground train", type_zh:"有地下小火車的觀光洞穴", main:true, img:IMG.postojna, link:"https://www.postojnska-jama.eu/en/", coords:"45.7831,14.2039", cost:"€33.50 pp · BOOK AHEAD", cost_zh:"每人 €33.50 · 請提前預訂",
+     desc:"One of the world’s great karst caves: a ~90 min guided tour with a double-track electric cave train plus ~1 km on foot through illuminated chambers. Open year-round (~10 °C inside — bring a jacket). Pre-book a fixed tour slot online; a group of 7 should lock it early.",
+     desc_zh:"世界著名的喀斯特洞穴之一：約 90 分鐘的導覽包括雙軌電動洞穴小火車，加上約 1 公里步行穿越燈光照明的洞廳。全年開放（洞內約 10°C，請帶外套）。請網上預訂固定場次；7 人團應及早鎖定。"},
+    {name:"Predjama Castle", type:"Renaissance cliff-cave castle", type_zh:"文藝復興崖洞城堡", main:true, img:IMG.predjama, link:"https://www.postojnska-jama.eu/en/predjama-castle/", coords:"45.8158,14.1278", cost:"€21.50 · combo €47.50", cost_zh:"€21.50 · 套票 €47.50",
+     desc:"The world’s largest cave castle (Guinness record), built into a 123 m cliff mouth ~9 km from the cave, famous for the legend of robber-knight Erazem. The ‘Two Adventures’ combo with the cave saves ~€7.50 pp.",
+     desc_zh:"世界最大的洞穴城堡（健力士紀錄），嵌於距洞穴約 9 公里、123 公尺高的崖洞口，以強盜騎士 Erazem 的傳說聞名。與洞穴的「Two Adventures」套票每人省約 €7.50。"},
+    {name:"Piran Old Town", type:"Venetian-Gothic coastal town", type_zh:"威尼斯哥德風海濱古城", main:true, img:IMG.piran, link:"https://www.portoroz.si/en/", coords:"45.5285,13.5683", cost:"Free", cost_zh:"免費",
+     desc:"A compact, beautifully preserved peninsula of narrow lanes and red rooftops, strongly Venetian after ~500 years under Venice. The historic core is pedestrian — walkable end to end in 15–20 min.",
+     desc_zh:"一座小巧、保存極佳的半島古城，狹窄巷弄與紅瓦屋頂，歷經約 500 年威尼斯統治而充滿威尼斯風情。歷史核心為步行區 — 步行 15–20 分鐘可走遍。"},
+    {name:"St George’s bell tower", type:"Climbable hilltop campanile", type_zh:"可登的山頂鐘樓", main:true, img:IMG.stGeorge, link:"https://www.portoroz.si/en/what-to-do/cultural-landmarks/sacred-sites/obj/19425-st-georges-church-bell-tower/", coords:"45.5293,13.5676", cost:"€3 (cash)", cost_zh:"€3（現金）",
+     desc:"Piran’s landmark church above town; its 46.5 m tower (modelled on St Mark’s in Venice) rewards a ~130-step climb with a 360° panorama over the rooftops and Adriatic — superb at sunset.",
+     desc_zh:"Piran 鎮上方的地標教堂；其 46.5 公尺鐘樓（仿威尼斯聖馬可鐘樓）值得爬約 130 級階梯，換來俯瞰屋頂與亞得里亞海的 360° 全景 — 日落時尤美。"},
+    {name:"Postojna Vivarium (Proteus)", type:"Live cave-animal exhibit", type_zh:"洞穴動物活體展館", extra:true, img:IMG.postojna, link:"https://www.postojnska-jama.eu/en/attractions-in-the-park/vivarium/", coords:"45.7831,14.2039", cost:"€12.80 (or bundle)", cost_zh:"€12.80（或套票）",
+     desc:"A small exhibit at the cave entrance showing live cave fauna — most famously the olm (Proteus), the blind ‘baby dragon’ salamander endemic to these caves. A good 30–45 min add-on.",
+     desc_zh:"洞穴入口處的小型展館，展示活的洞穴動物 — 最著名的是 olm（Proteus），這種洞穴特有的盲眼「龍寶寶」蠑螈。值得加遊 30–45 分鐘。"}
+  ],
+  hotels:[
+    {name:"Hotel Piran", type:"hotel", type_zh:"酒店", main:true, img:IMG.piran, link:"https://www.hotelpiran.com/en/", coords:"45.5277,13.5664",
+     meta:"4★ seafront hotel — book 3 rooms for 7", meta_zh:"4★ 海濱酒店 — 7 人訂 3 間房",
+     price:"~€330–450/night for 3 rooms · 2 nights", price_zh:"3 間客房每晚約 €330–450 · 2 晚",
+     park:"No old-town parking (pedestrian zone) — use Fornače garage + shuttle; ask the hotel about a guest rate.", park_zh:"舊城內無停車（步行區）— 使用 Fornače 停車場加接駁車；可向酒店詢問住客優惠價。",
+     desc:"A comfortable 4★ on the seafront. No single 7-person unit, so book three rooms (2 doubles + 1 triple, or 3 twins). Edges out Tartini on comfort.",
+     desc_zh:"舒適的海濱 4★ 酒店。沒有單一可住 7 人的房型，故訂三間客房（2 雙人＋1 三人，或 3 雙床）。舒適度略勝 Tartini。"},
+    {name:"Art Hotel Tartini", type:"hotel", type_zh:"酒店", img:IMG.tartini, link:"https://arthoteltartini.com/", coords:"45.5283,13.5683",
+     meta:"3★ right on Tartini Square — best location", meta_zh:"3★，就在 Tartini 廣場上 — 位置最佳",
+     price:"~€300–420/night for 3 rooms · 2 nights", price_zh:"3 間客房每晚約 €300–420 · 2 晚",
+     park:"Arranges discounted Fornače garage parking for guests — confirm the rate and van height when booking.", park_zh:"為住客安排 Fornače 停車場優惠 — 訂房時確認價格與小巴限高。",
+     desc:"Characterful boutique 3★ directly on the main square. Cover 7 via three rooms or rooms plus its apartment unit. Wins on location and has an explicit guest-parking arrangement.",
+     desc_zh:"別具特色的精品 3★，就在主廣場上。可訂三間客房，或客房加其公寓單位以容納 7 人。位置取勝，並有明確的住客停車安排。"},
+    {name:"Old-town 3-bedroom apartment", name_zh:"舊城 3 房公寓", type:"apartment", type_zh:"公寓", img:IMG.piran, link:"https://www.booking.com/city/si/piran.html", coords:"45.5285,13.5683",
+     meta:"Sleeps 7–8, kitchen, keeps the group together", meta_zh:"可住 7–8 人，有廚房，全團同住",
+     price:"~€230–380/night for the group", price_zh:"全團每晚約 €230–380",
+     park:"Same constraint — no old-town parking; use the Fornače garage + shuttle.", park_zh:"限制相同 — 舊城無停車；使用 Fornače 停車場加接駁車。",
+     desc:"For 7, a 3-bedroom old-town apartment (e.g. VIP Residence) is the best value and keeps everyone together. All old-town stays share the Fornače garage parking situation.",
+     desc_zh:"7 人而言，舊城的 3 房公寓（如 VIP Residence）最超值又能讓大家同住。所有舊城住宿都面對相同的 Fornače 停車情況。"}
+  ]
+},
+{
+  d:"02", m:"Apr", wd:"Friday · Day 5", wd_zh:"週五 · 第 5 天",
+  title:"Piran & the Adriatic coast", title_zh:"Piran 與亞得里亞海濱",
+  drive:"Local · optional short coastal drives · no hotel change", drive_zh:"當地 · 可選海濱短途 · 不換酒店",
+  route:"A full day on the coast. Climb the town walls for the best view, wander the lanes, and have a long seafood lunch. Optional short hops to the salt pans, clifftop nature reserve, or Venetian Koper.",
+  route_zh:"在海濱的一整天。登上城牆飽覽最佳景色、穿梭小巷，悠閒享用一頓海鮮午餐。可選短途前往鹽田、崖頂自然保護區，或威尼斯風格的 Koper。",
+  routeflag:{cls:"f-green", html:"🍽️ <b>Eat the catch.</b> Grilled fish and seafood risotto are the must-haves. Try Fritolin pri Cantini (casual, counter-service, cash only) or Restavracija Pavel on the seafront — reserve for 7. March means great seafood with no crowds.",
+    html_zh:"🍽️ <b>必吃海鮮。</b> 烤魚與海鮮燉飯不可錯過。可試 Fritolin pri Cantini（隨意、櫃枱點餐、只收現金）或海濱的 Restavracija Pavel — 7 人請訂位。三月的海鮮極好又沒人潮。"},
+  items:[
+    {name:"Piran Town Walls", type:"Medieval walls & best viewpoint", type_zh:"中世紀城牆與最佳觀景點", main:true, img:IMG.piranWalls, link:"https://wallsofpiran.com/en/information-for-visitors/", coords:"45.5275,13.5694", cost:"€3 adult", cost_zh:"成人 €3",
+     desc:"Well-preserved 15th–16th-c. walls on the hill behind town, with towers you can climb for arguably the best panorama of Piran’s peninsula and rooftops. ~10–15 min uphill from Tartini Square.",
+     desc_zh:"鎮後山丘上保存完好的 15–16 世紀城牆，可登塔俯瞰 — 大概是 Piran 半島與屋頂最棒的全景。自 Tartini 廣場上行約 10–15 分鐘。"},
+    {name:"Tartini Square", type:"Elegant marble main square", type_zh:"優雅的大理石主廣場", main:true, img:IMG.tartini, link:"https://www.portoroz.si/en/what-to-do/cultural-landmarks/", coords:"45.5283,13.5681", cost:"Free", cost_zh:"免費",
+     desc:"Piran’s oval marble-paved heart — a former inner harbour filled in 1894 — ringed by the Venetian-Gothic ‘Benečanka’ house and the town hall, centred on a statue of composer Giuseppe Tartini, born here in 1692.",
+     desc_zh:"Piran 的橢圓形大理石核心 — 1894 年填平的舊內港 — 周圍環繞威尼斯哥德式的「Benečanka」屋與市政廳，中央立著 1692 年生於此地的作曲家 Giuseppe Tartini 雕像。"},
+    {name:"Sečovlje Salina Nature Park", type:"Working traditional salt pans", type_zh:"運作中的傳統鹽田", extra:true, img:IMG.secovlje, link:"https://www.kpss.si/en/", coords:"45.4889,13.6086", cost:"€7 adult (from Apr 1)", cost_zh:"成人 €7（4 月 1 日起）",
+     desc:"Slovenia’s largest salt pans — a Ramsar wetland and birding hotspot at the Croatian border where salt is still hand-harvested. Big, flat and scenic; great off-season for birds and big-sky photos. (Price ticks up to in-season €7 exactly on Apr 1.)",
+     desc_zh:"斯洛維尼亞最大的鹽田 — 位於克羅地亞邊境的拉姆薩濕地與賞鳥熱點，至今仍以人手採鹽。地勢平坦遼闊；淡季最宜賞鳥與拍大景。（價格恰於 4 月 1 日漲至旺季 €7。）"},
+    {name:"Strunjan / Moon Bay cliffs", type:"Adriatic flysch cliffs reserve", type_zh:"亞得里亞濁積岩崖保護區", extra:true, img:IMG.strunjan, link:"https://www.parkstrunjan.si/en/", coords:"45.5347,13.6053", cost:"Free", cost_zh:"免費",
+     desc:"The highest flysch cliffs on the Adriatic (~80 m), ~10 min from Piran, with the crescent wild beach of Moon Bay below. A scenic, free clifftop walk — stay on the paths, the cliffs are crumbly.",
+     desc_zh:"亞得里亞海最高的濁積岩崖（約 80 公尺），距 Piran 約 10 分鐘，崖下是 Moon Bay 的新月形野灘。免費的崖頂步道 — 崖體易碎，請走步道。"},
+    {name:"Koper Old Town", type:"Venetian port city (day trip)", type_zh:"威尼斯港城（一日遊）", extra:true, img:IMG.koper, link:"https://www.visitkoper.si/en/", coords:"45.5481,13.7302", cost:"Free · tower ~€3", cost_zh:"免費 · 鐘樓約 €3",
+     desc:"Slovenia’s largest coastal city, ~30 min away, with a handsome Venetian-Gothic core around Titov trg — the Praetorian Palace, Loggia, cathedral and a climbable bell tower. Less touristy than Piran.",
+     desc_zh:"斯洛維尼亞最大的海濱城市，約 30 分鐘車程，圍繞 Titov trg 有優雅的威尼斯哥德核心 — Praetorian 宮、Loggia、主教座堂與可登的鐘樓。比 Piran 少遊客。"},
+    {name:"Portorož beach", type:"Resort beach town", type_zh:"度假海灘鎮", extra:true, img:IMG.portoroz, link:"https://www.portoroz.si/en/", coords:"45.5142,13.5908", cost:"Free", cost_zh:"免費",
+     desc:"Slovenia’s main seaside resort, 3 km from Piran, with the largest managed beaches, a marina and spa hotels. Quiet off-season — most useful as a base for the salt pans or a stroll.",
+     desc_zh:"斯洛維尼亞主要的海濱度假地，距 Piran 3 公里，有最大的人工管理海灘、遊艇碼頭與水療酒店。淡季清靜 — 主要作為前往鹽田或散步的據點。"}
+  ],
+  hotels:[
+    {name:"Same Piran base (night 2)", name_zh:"同一 Piran 住宿（第二晚）", type:"hotel", type_zh:"住宿", main:true, img:IMG.tartini, link:"https://www.hotelpiran.com/en/", coords:"45.5277,13.5664",
+     meta:"Hotel Piran / Art Hotel Tartini / apartment — second night", meta_zh:"Hotel Piran／Art Hotel Tartini／公寓 — 第二晚",
+     price:"included in the 2-night Piran stay", price_zh:"已含於 Piran 兩晚住宿",
+     park:"Fornače garage + shuttle.", park_zh:"Fornače 停車場加接駁車。",
+     desc:"Staying put in Piran for the second night — no packing. See Day 4 for the three recommended options.",
+     desc_zh:"在 Piran 連住第二晚 — 不用收拾行李。三個推薦選擇見第 4 天。"}
+  ]
+},
+{
+  d:"03", m:"Apr", wd:"Saturday · departure", wd_zh:"週六 · 離開",
+  title:"Piran → LJU airport · fly home", title_zh:"Piran → LJU 機場 · 返程",
+  drive:"Piran → LJU airport · ~140 km · ~1.5 hrs", drive_zh:"Piran → LJU 機場 · 約 140 公里 · 約 1.5 小時",
+  route:"Flight departs <b>10:10 AM</b>, so you’ll want to be at the airport by ~7:30–8:00 AM for international check-in and the rental return. Leave Piran by <b>~6:30 AM</b> and ask your hotel for an early breakfast box. Mostly motorway — an easy final drive.",
+  route_zh:"航班於 <b>上午 10:10</b> 起飛，因此最好在 <b>約上午 7:30–8:00</b> 抵達機場辦理國際登機與還車。請於 <b>約上午 6:30</b> 離開 Piran，並向酒店索取早餐外帶盒。全程多為高速公路 — 輕鬆的最後一段車程。",
+  routeflag:{cls:"f-blue", html:"🚐 <b>Easy drive, tight timing.</b> Return the minivan at LJU. Top up fuel near the airport before drop-off to avoid rental refuelling fees. Build a buffer — don’t cut the 6:30 AM departure fine.",
+    html_zh:"🚐 <b>路好開，但時間緊。</b> 在 LJU 還車。還車前在機場附近加滿油，以免被收租車加油費。預留緩衝 — 別把上午 6:30 出發卡得太死。"},
+  items:[], hotels:[]
+}
+];
+
+/* ===================== RENDER ===================== */
+const $ = s => document.querySelector(s);
+function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/'/g,'&#39;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function enc(o){ return esc(JSON.stringify(o)); }
+
+function card(it){
+  const badge = it.closed ? `<span class="pill closed">${p(UI.badge.closed)}</span>` : (it.extra ? `<span class="pill">${p(UI.badge.extra)}</span>` : '');
+  const img = it.img ? `style="background-image:url('${it.img}')"` : '';
+  const nm = dz(it,'name');
+  return `<button class="card" data-it='${enc(it)}'>
+    <div class="thumb" ${img} data-name="${esc(nm)}"></div>
+    <div class="cbody"><div class="cname">${esc(nm)}</div><div class="ctype">${esc(dz(it,'type'))}</div>
+    ${it.cost?`<span class="ccost">${esc(dz(it,'cost'))}</span>`:''}</div>${badge}</button>`;
+}
+function hotelCard(h){
+  const img = h.img ? `style="background-image:url('${h.img}')"` : '';
+  const label = p(UI.tag[h.type==='apartment'?'apartment':(h.type==='hotel'?'hotel':'stay')]) || p(UI.tag.stay);
+  return `<button class="hotel" data-it='${enc({...h,isHotel:true})}'>
+    <div class="hthumb" ${img}></div>
+    <div class="hbody"><span class="tag">${label}${h.main?p(UI.badge.rec):''}</span>
+    <div class="hname">${esc(dz(h,'name'))}</div><div class="hmeta">${esc(dz(h,'meta'))}</div>
+    <div class="hprice">${esc(dz(h,'price'))}</div>
+    <div class="hpark"><span>🅿️</span><span>${esc(dz(h,'park'))}</span></div></div></button>`;
+}
+
+function renderHero(){
+  const h=UI.hero;
+  $("#heroInner").innerHTML =
+    `<div class="eyebrow">${p(h.eyebrow)}</div>
+     <h1>${p(h.h1)}</h1>
+     <p class="sub">${p(h.sub)}</p>
+     <div class="hero-stats">${p(h.stats).map(s=>`<span class="stat">${s}</span>`).join('')}</div>`;
+}
+function renderHeads(){
+  const h=UI.heads;
+  $("#heads").innerHTML =
+    `<h3>${p(h.title)}</h3><p class="lead">${p(h.lead)}</p>
+     <div class="flaglist">${h.flags.map(f=>`<div class="flag ${f.cls}"><b>${p({en:f.en.b,zh:f.zh.b})}</b>${p({en:f.en.body,zh:f.zh.body})}</div>`).join('')}</div>`;
+}
+function renderCost(){
+  const c=UI.cost;
+  const cards = c.cards.map(cc=>{
+    const val = (LANG==='zh' && cc.valZh) ? cc.valZh : cc.val;
+    return `<div class="cost-card"><div class="lab">${p(cc)?'':''}${p({en:cc.en.lab,zh:cc.zh.lab})}</div><div class="val">${val}</div><div class="sub">${p({en:cc.en.sub,zh:cc.zh.sub})}</div></div>`;
+  }).join('');
+  $("#costWrap").innerHTML =
+    `<div class="sec-head"><h2>${p(c.h2)}</h2><p>${p(c.sub)}</p></div>
+     <div class="cost-grid">${cards}</div>
+     <div class="cost-total"><div><div style="font-size:13px;color:#cfe0d9;margin-bottom:3px">${p({en:c.total.en.label,zh:c.total.zh.label})}</div><div class="big">${c.total.en.big}</div></div>
+     <div class="note">${p({en:c.total.en.note,zh:c.total.zh.note})}</div></div>`;
+}
+function renderDays(){
+  const days=$("#days"), nav=$("#daynav");
+  days.innerHTML=''; nav.innerHTML='';
+  DAYS.forEach((day,i)=>{
+    const mains=(day.items||[]).filter(x=>!x.extra && !x.closed);
+    const extras=(day.items||[]).filter(x=>x.extra || x.closed);
+    let html=`<div class="day" id="day${i}">
+      <div class="day-head">
+        <div class="day-badge"><span class="d">${day.d}</span><span class="m">${day.m}</span></div>
+        <div class="ttl"><h3>${esc(dz(day,'title'))}</h3><div class="wd">${esc(dz(day,'wd'))}</div></div>
+        <div class="drive">🚐 ${esc(dz(day,'drive'))}</div>
+      </div>
+      <div class="day-body"><p class="route">${dz(day,'route')}</p>
+      ${day.routeflag?`<div class="routeflag ${day.routeflag.cls}">${LANG==='zh'?day.routeflag.html_zh:day.routeflag.html}</div>`:''}`;
+    if(mains.length){ html+=`<div class="subhead">${p(UI.subhead.main)}</div><div class="items">${mains.map(card).join('')}</div>`; }
+    if(extras.length){ html+=`<div class="subhead">${p(UI.subhead.more)}</div><div class="items compact">${extras.map(card).join('')}</div>`; }
+    if(day.hotels && day.hotels.length){ html+=`<div class="subhead">${p(UI.subhead.sleep)}</div>${day.hotels.map(hotelCard).join('')}`; }
+    html+=`</div></div>`;
+    days.insertAdjacentHTML('beforeend', html);
+    const navLabel = LANG==='zh' ? `${MNUM[day.m]}/${parseInt(day.d,10)}` : `${day.m} ${parseInt(day.d,10)}`;
+    nav.insertAdjacentHTML('beforeend', `<a href="#day${i}">${navLabel}</a>`);
+  });
+  // image fallback
+  document.querySelectorAll('.thumb,.hthumb').forEach(el=>{
+    const bg=el.style.backgroundImage;
+    if(!bg){ el.closest('.card,.hotel')?.classList.add('noimg'); return; }
+    const probe=new Image();
+    probe.onerror=()=>el.closest('.card,.hotel')?.classList.add('noimg');
+    probe.src=bg.slice(5,-2);
+  });
+}
+function renderPrac(){
+  const c=UI.prac;
+  $("#pracWrap").innerHTML =
+    `<div class="sec-head"><h2>${p(c.h2)}</h2><p>${p(c.sub)}</p></div>
+     <div class="prac-grid">${c.cards.map(cc=>`<div class="prac"><h4>${p({en:cc.en.h4,zh:cc.zh.h4})}</h4><p>${p({en:cc.en.p,zh:cc.zh.p})}</p></div>`).join('')}</div>`;
+}
+function renderFooter(){ $("#footer").innerHTML = p(UI.footer); }
+
+function renderAll(){
+  document.documentElement.lang = LANG==='zh' ? 'zh-Hant' : 'en';
+  renderHero(); renderHeads(); renderCost(); renderDays(); renderPrac(); renderFooter();
+  document.querySelectorAll('#langToggle button').forEach(b=>b.classList.toggle('active', b.dataset.l===LANG));
+}
+
+/* ===================== MODAL ===================== */
+const mb=$("#modalBg");
+function openModal(it){
+  const mImg=$("#mImg");
+  mImg.style.backgroundImage = it.img?`url('${it.img}')`:'';
+  mImg.classList.toggle('noimg', !it.img);
+  $("#mType").textContent = dz(it,'type')||'';
+  $("#mName").textContent = dz(it,'name');
+  const cost = it.isHotel ? dz(it,'price') : dz(it,'cost');
+  $("#mCost").textContent = cost||''; $("#mCost").style.display = cost?'inline-block':'none';
+  $("#mDesc").textContent = dz(it,'desc')||'';
+  const pk=$("#mPark");
+  if(it.isHotel && (it.park||it.park_zh)){ pk.style.display='block'; pk.innerHTML='🅿️ <b>'+esc(p(UI.modal.park))+'：</b> '+esc(dz(it,'park')); }
+  else { pk.style.display='none'; }
+  $("#mActions").innerHTML =
+    `<a class="btn primary" href="${it.link}" target="_blank" rel="noopener">${p(it.isHotel?UI.modal.book:UI.modal.info)}</a>
+     <a class="btn" href="https://www.google.com/maps/search/?api=1&query=${it.coords}" target="_blank" rel="noopener">${p(UI.modal.maps)}</a>`;
+  $("#mMap").innerHTML = `<iframe loading="lazy" src="https://maps.google.com/maps?q=${it.coords}&z=13&output=embed" title="map"></iframe>`;
+  mb.classList.add('open'); document.body.style.overflow='hidden';
+}
+function closeModal(){ mb.classList.remove('open'); $("#mMap").innerHTML=''; document.body.style.overflow=''; }
+
+document.body.addEventListener('click', e=>{
+  const c=e.target.closest('[data-it]');
+  if(c){ openModal(JSON.parse(c.getAttribute('data-it'))); }
+});
+$("#mClose").addEventListener('click', closeModal);
+mb.addEventListener('click', e=>{ if(e.target===mb) closeModal(); });
+document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeModal(); });
+
+/* language toggle */
+$("#langToggle").addEventListener('click', e=>{
+  const b=e.target.closest('button'); if(!b) return;
+  if(b.dataset.l!==LANG){ LANG=b.dataset.l; closeModal(); renderAll(); }
+});
+/* toggle style on scroll (over hero vs not) */
+const lt=$("#langToggle");
+window.addEventListener('scroll', ()=>{ lt.classList.toggle('scrolled', window.scrollY>80); }, {passive:true});
+
+/* init */
+renderAll();
+</script>
+</body>
+</html>
